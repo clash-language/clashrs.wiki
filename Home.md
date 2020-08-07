@@ -54,12 +54,14 @@ Implement the Rust-bootstrapped Query Engine in [Phase 3](https://github.com/cla
 ## The objective of this phase is to build a query system that incorporates the completed lexical analysis pieces and AST tokenizer from [Phase 1](https://github.com/clash-language/clashrs/wiki/_new#phase-1)
 
 ## **Phase 4** - Bootstrapped Rust Compilation
-## The objective of this phase is to write a compiler in Rust that performs each of the following major milestones:
-### Modulate the bootstrapped package to take one of required options:
+
+### The objective of this phase is to write a compiler in Rust that performs each of the following major milestones:
+
+#### Modulate the bootstrapped package to take one of required options:
 #### `cargo test --all`
 Performs each of the tests in the tests sub-directory with human-readable debug logging written out to STDOUT
 
-#### `cargo run --example=<clash test file> --to=<unicode | ast | ast_desugared | borrow_checked | cfg | hir | ivwfmir | mir | llvmir>
+#### `cargo run --example=<clash test file> --to=<unicode | ast | ast_desugared | borrow_checked | cfg | hir | ivwfmir | mir | llvmir>`
 Performs what you'd expect: checks for the filename. If the file is found and readable, try to compile to the `--to` degree. The identifiers from the `--to` argument are:
 - _unicode_: A raw unicode stream that is formatted to UTF-8 for terminal output
 - _ast_: The AST tree with syntactic sugar from the original source
