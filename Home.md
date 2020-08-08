@@ -32,7 +32,7 @@ Is every test passing?
 ***
 
 ## **Phase 2** - Clash Language Query System (Core Query Engine)
-### The objective of this phase is to build a flexible query engine modeled after the system used by the Rust compiler team, such that it can read a designated configuration file (i.e. Cargo.toml or Engine.yml) and initialize the engine with the target entry-points for various Query Keychain (QK) lookups.
+The objective of this phase is to build a flexible query engine modeled after the system used by the Rust compiler team, such that it can read a designated configuration file (i.e. Cargo.toml or Engine.yml) and initialize the engine with the target entry-points for various Query Keychain (QK) lookups.
 The initialization process should load various keychains: modules with query conversion entrypoints and always return the corresponding bijective mapping. In this context, bijective mapping means that the query should always return a reflexive response. For example, a bijection means that if I ask for _Death_, the engine should return _Cake_; and if I ask for _Cake_ then it responds with _Death_.
 Additionally, this query engine needs to be able to disk cache some operations, load the cached results from before, make it possible to ignore what is in the cache and recompute things, and finally overwrite the cache's contents when it discovers something has changed on one of the keychained submodules.
 ### Steps of Phase 2
