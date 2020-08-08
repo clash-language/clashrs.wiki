@@ -1,5 +1,5 @@
-# Clash (Combining Language And Shell)
-### This page covers the high-level flow for managing the development milestones of the Clash compiler and its related technologies.  
+# **Clash (Combining Language And Shell)**
+This page covers the high-level flow for managing the development milestones of the Clash compiler and its related technologies.  
 Disclaimer: Clash is an attempt to improve the Linux OS community by offering a modern alternative to GNU Bash shell. The BASH terminal is something I love very dearly, and I want to honor its legacy with a fully-fledged general-purpose programming language and shell interpreter. The Clash Project is not affiliated with, or intends to compete with, the developers at [Clash-lang](https://github.com/clash-lang) who are working on a powerful, low-level engineering language with Haskell. Any similarity in our names is entirely coincidental, and there is little conceptual overlap in our respective endeavors. Please check them out and support their inspiring efforts.
 ***
 
@@ -32,7 +32,7 @@ Is every test passing?
 ***
 
 ## **Phase 2** - Clash Language Query System (Core Query Engine)
-## The objective of this phase is to build a flexible query engine modeled after the system used by the Rust compiler team, such that it can read a designated configuration file (i.e. Cargo.toml or Engine.yml) and initialize the engine with the target entry-points for various Query Keychain (QK) lookups.
+### The objective of this phase is to build a flexible query engine modeled after the system used by the Rust compiler team, such that it can read a designated configuration file (i.e. Cargo.toml or Engine.yml) and initialize the engine with the target entry-points for various Query Keychain (QK) lookups.
 The initialization process should load various keychains: modules with query conversion entrypoints and always return the corresponding bijective mapping. In this context, bijective mapping means that the query should always return a reflexive response. For example, a bijection means that if I ask for _Death_, the engine should return _Cake_; and if I ask for _Cake_ then it responds with _Death_.
 Additionally, this query engine needs to be able to disk cache some operations, load the cached results from before, make it possible to ignore what is in the cache and recompute things, and finally overwrite the cache's contents when it discovers something has changed on one of the keychained submodules.
 ### Steps of Phase 2
