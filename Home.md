@@ -1,4 +1,4 @@
-# **Clash (Combining Language And Shell)**
+# **Clash (Combined Language And Shell)**
 This page covers the high-level flow for managing the development milestones of the Clash compiler and its related technologies.  
 Disclaimer: Clash is an attempt to improve the Linux OS community by offering a modern alternative to GNU Bash shell. The BASH terminal is something I love very dearly, and I want to honor its legacy with a fully-fledged general-purpose programming language and shell interpreter. The Clash Project is not affiliated with, or intends to compete with, the developers at [Clash-lang](https://github.com/clash-lang) who are working on a powerful, low-level engineering language with Haskell. Any similarity in our names is entirely coincidental, and there is little conceptual overlap in our respective endeavors. Please check them out and support their inspiring efforts.
 ***
