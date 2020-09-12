@@ -37,6 +37,7 @@ The initialization process should load various keychains: modules with query con
 Additionally, this query engine needs to be able to disk cache some operations, load the cached results from before, make it possible to ignore what is in the cache and recompute things, and finally overwrite the cache's contents when it discovers something has changed on one of the keychained submodules.
 ### Steps of Phase 2
 Note, steps 1 and 2 are co-requisites.
+
 0. Review threading fundamentals, and learn how they apply to Rust's async/await patterns. In particular, learn how Rust uses `Future`s, callbacks, and new things like `Pin`. 
 1. Create a Python package that prepares the Rust source for a QK module, including but not limited to 
 - A configuration file specific to that QK
